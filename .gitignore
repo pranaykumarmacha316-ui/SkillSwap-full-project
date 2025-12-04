@@ -1,0 +1,10 @@
+# backend
+/target/
+.gradle/
+
+# frontend
+/node_modules/
+build/
+
+# general
+.DS_Store
